@@ -31,7 +31,9 @@ The [literature review](docs/literature-review.md) shows why this matters. Resea
 
 ```
 notebooks/   Colab notebooks (GeoPandas pipeline)
-data/        target_tracts.csv and the low-lying tract shapefile (zipped)
+data/        target_tracts.csv, the low-lying tract shapefile (zipped), and
+             US_Coastal_Elevation_Precipitation_Samples_2025.csv: 2,764 coastal sample
+             points with elevation (m) and 2025 annual precipitation, exported from Earth Engine
 scripts/     Helper for rebuilding a 2011 ACS geography file from the Census PDF
 docs/        Literature review
 ```
