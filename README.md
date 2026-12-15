@@ -23,6 +23,7 @@ The [literature review](docs/literature-review.md) shows why this matters. Resea
 
 | Notebook | What it does |
 |---|---|
+| [`00_coastline_and_pinellas_pilot`](notebooks/00_coastline_and_pinellas_pilot.ipynb) | Where it started: processes the national coastline (components, geodesic length, threshold sensitivity), then pilots the coastal-tract selection on Pinellas County, FL |
 | [`01_coastal_tracts_demographic_regression`](notebooks/01_coastal_tracts_demographic_regression.ipynb) | Income, education and population trends, 2000–present: a per-tract regression that classifies each tract's trend, with plots and a map |
 | [`02_coastal_gentrification`](notebooks/02_coastal_gentrification.ipynb) | National coastal-tract selection and the low-lying target tracts |
 | [`03_national_lowlying_tract_tenure`](notebooks/03_national_lowlying_tract_tenure.ipynb) | Full national pipeline: NHGIS/ACS downloads, harmonization to 2020 tracts, state z-scores, clusters across 6 coastal regions, pre- vs. post-COVID, education, income and hurricane paths |
